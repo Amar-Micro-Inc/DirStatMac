@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleExecutable</key><string>DirStatMac</string>
+    <key>CFBundleIdentifier</key><string>com.amar.dirstatmac</string>
+    <key>CFBundleIconFile</key><string>DirStatMac.icns</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleName</key><string>DirStatMac</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.0.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>NSHumanReadableCopyright</key><string>© 2026 Amar Micro Inc.</string>
+    <key>LSMinimumSystemVersion</key><string>27.0</string>
+    <key>NSDesktopFolderUsageDescription</key>
+    <string>DirStatMac reads file names and sizes on your Desktop to show disk usage. Scanning is read-only.</string>
+    <key>NSDocumentsFolderUsageDescription</key>
+    <string>DirStatMac reads file names and sizes in Documents to show disk usage. Scanning is read-only.</string>
+    <key>NSDownloadsFolderUsageDescription</key>
+    <string>DirStatMac reads file names and sizes in Downloads to show disk usage. Scanning is read-only.</string>
+    <key>NSRemovableVolumesUsageDescription</key>
+    <string>DirStatMac reads file names and sizes on removable drives to show disk usage. Scanning is read-only.</string>
+    <key>NSNetworkVolumesUsageDescription</key>
+    <string>DirStatMac reads file names and sizes on network volumes to show disk usage. Scanning is read-only.</string>
+</dict>
+</plist>
